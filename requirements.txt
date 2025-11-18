@@ -1,4 +1,2 @@
 Flask
-pymongo
-dnspython
-python-dotenv
+redis
